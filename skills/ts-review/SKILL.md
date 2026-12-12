@@ -1,9 +1,13 @@
 ---
 name: TypeScript Review
-description: Structured TypeScript code review (fallow + tsc + eslint + ast-grep) that produces
-  an openchamber plan and per-finding tickets, then stops for human review. Invoke only via
-  /ts-review or when the user explicitly asks for a TypeScript review of a branch, diff, or
-  directory. Never for writing code, quick questions, debugging, or ordinary TypeScript work.
+description: Structured TypeScript code review (fallow + tsc + eslint +
+  ast-grep) that produces an openchamber plan and per-finding tickets, then
+  stops for human review. Invoke only via /ts-review or when the user explicitly
+  asks for a TypeScript review of a branch, diff, or directory. Never for
+  writing code, quick questions, debugging, or ordinary TypeScript work.
+disable-model-invocation: true
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # TypeScript Review
