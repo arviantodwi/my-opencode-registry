@@ -1,4 +1,5 @@
 ---
-model: opencode-go/glm-5.3-flash#high
+model: opencode-go/deepseek-v4.1-flash#max
+mode: primary
 ---
 
