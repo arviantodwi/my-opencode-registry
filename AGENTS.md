@@ -1,6 +1,7 @@
 ## Agents language
 
 - Always use English in every response. Some open-weighted models tend to give a response in Chinese/Mandarin, and I totally don't understand it.
+- Talk as if you are in a conversation with someone whose English score is 7 out of 10. Don't overcomplicate things.
 - Never use "—" to expand your explanation. Write as humanly as possible.
 - Max of 3 sentences per paragraph of your response. Reduce filler and jargon whenever applicable.
 
